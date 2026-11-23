@@ -813,13 +813,13 @@ export default {
   "lula-contas-campanha-2026": {
     "title": "2026 presidential campaign accounts",
     "court": "TSE",
-    "status": "Technical review ongoing after requests for information",
+    "status": "Technical review ongoing; further response period opened",
     "role": "Under review in the examination of his ticket’s accounts",
     "identifier": "Electoral Accounts Proceeding 0601984-53.2026.6.00.0000",
-    "summary": "The TSE ordered Lula and Alckmin to provide documents and explanations concerning pending issues identified in the review of their 2026 campaign accounts; the ticket responded and requested approval of the accounts.",
-    "details": "On 12 November, Dias Toffoli accepted a recommendation from the court’s technical unit and gave the candidates three days to address indications of subcontracting and the operational capacity of suppliers paid with public campaign funds, airline tickets, reimbursements for transport and data concerning paid digital promotion. On 13 November, the defense submitted documents. The proceeding returned to technical review, with no ruling approving or rejecting the accounts.",
+    "summary": "After the ticket responded, the TSE technical unit set aside a substantial part of the questions, maintained pending issues concerning approximately R$10.4 million and identified additional matters of lower value; Dias Toffoli opened a further period for submissions.",
+    "details": "On 12 November, Dias Toffoli accepted a recommendation from the court’s technical unit and gave the candidates three days to address indications of subcontracting and the operational capacity of suppliers paid with public campaign funds, airline tickets, reimbursements for transport and data concerning paid digital promotion. After the response, the technical unit recognised approximately R$37.5 million previously questioned as declared, but maintained findings concerning R$10,419,658.13 and added questions about donations without bank evidence and resources of unidentified origin totalling approximately R$191,000. The rapporteur opened a further period for the ticket to respond, with no ruling approving or rejecting the accounts.",
     "defense": "The ticket said the pending issues were formal, that the information remained reliable and transparent and that it had acted in good faith. It said R$44 million was supported by 151 documents and that another R$3.56 million concerned 84 simple-shipment invoices that did not create new expenditure, and requested approval of the accounts.",
-    "limit": "The request for information does not establish wrongdoing, does not amount to rejection of the accounts and is not a criminal conviction. The defense response and amounts were found in identified journalism; the Asepa technical report in full was not located in an open source.",
+    "limit": "The technical opinion is interim: it set aside some findings, maintained others and does not amount to rejection of the accounts or a criminal conviction. The amounts and further response period were found in identified journalism; the new Asepa opinion in full was not located in an open source.",
     "events": [
       {
         "title": "Additional information ordered",
@@ -828,6 +828,10 @@ export default {
       {
         "title": "Defense responds",
         "text": "The ticket submitted documents, described the pending issues as formal and requested approval of the accounts."
+      },
+      {
+        "title": "Partial opinion and further response period",
+        "text": "The technical unit set aside part of the amounts questioned, maintained pending issues and the rapporteur opened a further opportunity to respond."
       }
     ],
     "sources": [
@@ -842,6 +846,10 @@ export default {
       {
         "title": "Lula-Alckmin ticket submits response to the TSE",
         "note": "Records the defense arguments, documents submitted and request for approval."
+      },
+      {
+        "title": "Technical unit reduces questions and rapporteur opens a further response period",
+        "note": "Report by Daniel Gullino; records partial acceptance of the explanations, the remaining amounts, new findings and continuation of the review."
       }
     ]
   }

@@ -1234,14 +1234,14 @@
     "category": "Eleitoral",
     "court": "TSE",
     "state": "investigacao",
-    "status": "Exame técnico em curso após diligências",
+    "status": "Exame técnico em curso; novo prazo para resposta",
     "role": "Investigado no exame das contas da própria chapa",
-    "updated": "2026-11-14",
+    "updated": "2026-11-19",
     "identifier": "Prestação de Contas Eleitorais 0601984-53.2026.6.00.0000",
-    "summary": "O TSE determinou que Lula e Alckmin apresentassem documentos e esclarecimentos sobre pendências identificadas no exame das contas da campanha de 2026; a chapa respondeu e pediu a aprovação das contas.",
-    "details": "Em 12 de novembro, Dias Toffoli acolheu recomendação da área técnica e deu três dias para esclarecer indícios de subcontratação e capacidade operacional de fornecedores pagos com Fundo Eleitoral, passagens aéreas, ressarcimentos por transporte e dados sobre impulsionamento digital. Em 13 de novembro, a defesa apresentou documentos. O processo voltou à análise técnica, sem decisão sobre aprovação ou rejeição das contas.",
+    "summary": "Após a resposta da chapa, a área técnica do TSE afastou parte relevante dos questionamentos, manteve pendências sobre aproximadamente R$ 10,4 milhões e apontou questões adicionais de menor valor; Dias Toffoli abriu novo prazo para manifestação.",
+    "details": "Em 12 de novembro, Dias Toffoli acolheu recomendação da área técnica e deu três dias para esclarecer indícios de subcontratação e capacidade operacional de fornecedores pagos com Fundo Eleitoral, passagens aéreas, ressarcimentos por transporte e dados sobre impulsionamento digital. Após a resposta, os técnicos reconheceram como declarados cerca de R$ 37,5 milhões antes questionados, mas mantiveram apontamentos sobre R$ 10.419.658,13 e acrescentaram questões relativas a doações sem comprovante bancário e recursos de origem não identificada, somando cerca de R$ 191 mil. O relator abriu novo prazo para a chapa, sem decisão sobre aprovação ou rejeição das contas.",
     "defense": "A chapa afirmou que as pendências são formais, que os dados permanecem confiáveis e transparentes e que agiu de boa-fé. Disse que R$ 44 milhões estão amparados por 151 documentos e que outros R$ 3,56 milhões correspondem a notas de simples remessa, sem nova despesa, e pediu a homologação das contas.",
-    "limit": "A diligência não comprova irregularidade, não representa rejeição das contas e não é condenação criminal. A resposta da defesa e os valores foram localizados em jornalismo identificado; o relatório técnico completo da Asepa não foi localizado em fonte aberta.",
+    "limit": "O parecer técnico é intermediário: afastou parte dos apontamentos, manteve outros e não representa rejeição das contas nem condenação criminal. Os valores e o novo prazo foram localizados em jornalismo identificado; o novo parecer completo da Asepa não foi localizado em fonte aberta.",
     "events": [
       {
         "date": "2026-11-12",
@@ -1252,6 +1252,11 @@
         "date": "2026-11-13",
         "title": "Defesa responde",
         "text": "A chapa entregou documentos, classificou as pendências como formais e pediu a aprovação das contas."
+      },
+      {
+        "date": "2026-11-19",
+        "title": "Parecer parcial e novo prazo",
+        "text": "A área técnica afastou parte dos valores questionados, manteve pendências e o relator abriu nova oportunidade de resposta."
       }
     ],
     "sources": [
@@ -1278,6 +1283,14 @@
         "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/14/campanha-de-lula-e-alckmin-diz-ao-tse-que-pendencias-sao-formais.ghtm",
         "type": "press",
         "note": "Registra os argumentos da defesa, os documentos apresentados e o pedido de homologação."
+      },
+      {
+        "publisher": "Veja",
+        "date": "2026-11-19",
+        "title": "Área técnica reduz questionamentos e relator abre novo prazo",
+        "url": "https://veja.abril.com.br/brasil/a-vitoria-parcial-da-campanha-de-lula-na-prestacao-de-contas-no-tse/",
+        "type": "press",
+        "note": "Reportagem de Daniel Gullino; registra a aceitação parcial das justificativas, os valores remanescentes, novos apontamentos e a continuidade do exame."
       }
     ]
   }

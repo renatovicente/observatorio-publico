@@ -89,14 +89,14 @@
     "category": "Criminal",
     "court": "STF · Polícia Federal",
     "state": "investigacao",
-    "status": "Inquérito sigiloso em andamento",
+    "status": "Inquérito em curso; PGR apoia prorrogação",
     "role": "Investigado",
-    "updated": "2026-11-11",
+    "updated": "2026-11-17",
     "identifier": "Petição vinculada ao Inquérito 5.026",
-    "summary": "A PF apura possíveis irregularidades no financiamento da cinebiografia de Jair Bolsonaro por Daniel Vorcaro. A inclusão de Flávio como investigado foi autorizada em julho de 2026; em novembro, a continuidade do inquérito sigiloso foi novamente confirmada.",
-    "details": "A investigação aborda suspeitas de lavagem de dinheiro, evasão de divisas e corrupção. A autorização de André Mendonça, com manifestação favorável da PGR, tornou-se pública em setembro. Em outubro, a PF pediu mais 90 dias para análises e cooperação internacional. Em 11/11, o Aos Fatos verificou com STF e PF que não houve encerramento e que o inquérito continuava em curso sob sigilo.",
-    "defense": "Flávio reconheceu ter solicitado recursos para o filme e afirma que o financiamento foi privado e lícito.",
-    "limit": "A confirmação de continuidade não informa se o pedido de prorrogação foi formalmente deferido nem revela diligências protegidas pelo sigilo. Não foi localizada condenação. A frente sobre emendas parlamentares relacionadas à produtora não deve ser confundida automaticamente com este inquérito.",
+    "summary": "A PF apura possíveis irregularidades no financiamento da cinebiografia de Jair Bolsonaro por Daniel Vorcaro. A inclusão de Flávio como investigado foi autorizada em julho de 2026; em 17 de novembro, a PGR apoiou o pedido da PF por mais 90 dias de investigação.",
+    "details": "A investigação aborda suspeitas de lavagem de dinheiro, evasão de divisas e corrupção. A autorização de André Mendonça, com manifestação favorável da PGR, tornou-se pública em setembro. Em outubro, a PF pediu mais 90 dias para concluir perícias contábeis, analisar documentos e aguardar cooperação dos Estados Unidos sobre registros financeiros de entidades estrangeiras. Em 17/11, Paulo Gonet afirmou não ver impedimento à dilação solicitada.",
+    "defense": "Flávio reconheceu ter solicitado recursos para o filme e afirma que o financiamento foi privado e lícito e que não combinou vantagem indevida com Daniel Vorcaro.",
+    "limit": "O parecer favorável da PGR não comprova que o STF tenha deferido a prorrogação nem antecipa o resultado das diligências. O inquérito permanece sigiloso e não foi localizada condenação. A frente sobre emendas parlamentares relacionadas à produtora não deve ser confundida automaticamente com este inquérito.",
     "events": [
       {
         "date": "2026-07-22",
@@ -112,6 +112,11 @@
         "date": "2026-11-11",
         "title": "Continuidade confirmada",
         "text": "Checagem jornalística registrou que o inquérito permanecia em curso e sob sigilo."
+      },
+      {
+        "date": "2026-11-17",
+        "title": "PGR apoia prorrogação",
+        "text": "Paulo Gonet manifestou-se a favor de mais 90 dias para perícias e cooperação internacional."
       }
     ],
     "sources": [
@@ -146,6 +151,14 @@
         "url": "https://www.aosfatos.org/noticias/pf-investigacao-repasses-vorcaro-dark-horse/",
         "type": "press",
         "note": "Checagem de Luiza Vezzá; STF e PF confirmaram sigilo e ausência de encerramento."
+      },
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-11-17",
+        "title": "PGR apoia prorrogação por 90 dias no caso Dark Horse",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pgr-e-a-favor-de-prorrogacao-de-investigacao-do-caso-dark-horse",
+        "type": "press",
+        "note": "Registra o parecer da PGR, as diligências pendentes e a posição pública de Flávio."
       }
     ]
   },
@@ -155,14 +168,14 @@
     "category": "Criminal",
     "court": "STF · Polícia Federal",
     "state": "investigacao",
-    "status": "Investigação em curso; recurso sobre passaporte pautado",
+    "status": "Recurso em julgamento; relator mantém cautelares",
     "role": "Investigado",
-    "updated": "2026-11-13",
+    "updated": "2026-11-20",
     "identifier": "STF PET 16.877/DF",
-    "summary": "Inquérito distinto de Dark Horse apura suspeitas de lavagem de dinheiro e evasão de divisas. A PF confirmou cautelares de viagem e contato e informou que investiga as circunstâncias do descumprimento; o STF pautou o recurso da defesa sobre o passaporte para 20 a 30 de novembro.",
-    "details": "A apuração surgiu de investigação sobre pagamentos e apostas no Rio Grande do Sul. Segundo reportagens, a PF examina possível participação econômica de Flávio em empresas ligadas a Willer Tomaz. Em 28/10, a PF informou que os passaportes brasileiros foram cancelados, que não houve entrega de eventuais documentos estrangeiros no prazo e que não encontrou registro oficial de saída por posto migratório. Em 13/11, Cármen Lúcia pautou na Primeira Turma, para 20 a 30 de novembro, o recurso contra a apreensão e o cancelamento do passaporte.",
+    "summary": "Inquérito distinto de Dark Horse apura suspeitas de lavagem de dinheiro e evasão de divisas. No julgamento virtual do recurso da defesa, Alexandre de Moraes votou por manter o cancelamento dos passaportes e a proibição de contato com Willer Tomaz; os demais votos ainda estavam pendentes.",
+    "details": "A apuração surgiu de investigação sobre pagamentos e apostas no Rio Grande do Sul. Segundo reportagens, a PF examina possível participação econômica de Flávio em empresas ligadas a Willer Tomaz. Em 28/10, a PF informou que os passaportes brasileiros foram cancelados e que investigava o descumprimento das cautelares. Em 20/11, Moraes abriu o julgamento virtual votando por rejeitar o recurso e manter as restrições, sob o fundamento de risco à investigação; a sessão permanece prevista até 30/11.",
     "defense": "Flávio nega conta conjunta, participação societária e irregularidades. Sua defesa pediu o afastamento de Alexandre de Moraes da relatoria, a redistribuição a André Mendonça e a revogação das cautelares; sustentou que a amizade explicaria viagens e contatos, que o Santander não confirmou participação de Flávio na conta mencionada e que faltava justificativa para as restrições. Willer Tomaz também nega irregularidades.",
-    "limit": "O agendamento do recurso não antecipa seu resultado nem encerra o inquérito. As cautelares e a apuração do descumprimento não são condenação. A PF esclareceu que restrições sobre documentos de viagem, isoladamente, não caracterizam condição de foragido nem autorizam prisão. O processo é sigiloso. O fato de Tomaz ser alvo no caso do INSS não torna Flávio automaticamente investigado naquele procedimento.",
+    "limit": "O voto do relator não é resultado colegiado final e não encerra o recurso nem o inquérito. As cautelares e a apuração do descumprimento não são condenação. A PF esclareceu que restrições sobre documentos de viagem, isoladamente, não caracterizam condição de foragido nem autorizam prisão. O processo é sigiloso. O fato de Tomaz ser alvo no caso do INSS não torna Flávio automaticamente investigado naquele procedimento.",
     "events": [
       {
         "date": "2026-10-16",
@@ -187,7 +200,12 @@
       {
         "date": "2026-11-13",
         "title": "Recurso pautado",
-        "text": "A Primeira Turma marcou para 20 a 30 de novembro o julgamento virtual do recurso sobre a apreensão e o cancelamento do passaporte."
+        "text": "A Primeira Turma marcou para 20 a 30 de novembro o julgamento virtual do recurso sobre as cautelares."
+      },
+      {
+        "date": "2026-11-20",
+        "title": "Relator vota por manter restrições",
+        "text": "Alexandre de Moraes votou por rejeitar o recurso e conservar o cancelamento dos passaportes e a proibição de contato com Tomaz."
       }
     ],
     "sources": [
@@ -246,6 +264,66 @@
         "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/13/carmen-marca-julgamento-de-recurso-de-flavio-sobre-passaporte.ghtm",
         "type": "press",
         "note": "Reportagem de Malu Vaz; julgamento virtual previsto de 20 a 30 de novembro."
+      },
+      {
+        "publisher": "Folha de S.Paulo",
+        "date": "2026-11-20",
+        "title": "Moraes vota por manter passaportes cancelados e restrição de contato",
+        "url": "https://www1.folha.uol.com.br/poder/2026/11/moraes-vota-no-stf-para-manter-passaportes-de-flavio-bolsonaro-cancelados.shtml",
+        "type": "press",
+        "note": "Registra o primeiro voto; julgamento virtual previsto até 30 de novembro."
+      }
+    ]
+  },
+  {
+    "id": "interferencia-estrangeira-rockbridge-2026",
+    "title": "Inquérito sobre possível financiamento e interferência estrangeira na campanha",
+    "category": "Criminal",
+    "court": "STF · Polícia Federal",
+    "state": "investigacao",
+    "status": "Inquérito policial instaurado; apuração em curso",
+    "role": "Alvo direto da investigação sobre a própria campanha",
+    "updated": "2026-11-10",
+    "summary": "A PF instaurou inquérito, por ordem de Flávio Dino, para apurar possível origem estrangeira de recursos, serviços ou outras vantagens em benefício da campanha presidencial de Flávio, além de eventual atuação da Rockbridge Network e assimetrias deliberadas de plataformas digitais.",
+    "details": "Em 27 de outubro, Dino determinou a abertura de autos apartados para investigar os aspectos penais de informações apresentadas ao STF. A decisão manda apurar origem, circulação e destino de recursos estrangeiros; pagamentos e publicidade atribuídos a perfis estrangeiros; possível participação consciente de pessoas no Brasil; contatos com a Rockbridge Network; interesses em minerais críticos; e manipulações algorítmicas. Em 10 de novembro, a CNN confirmou que a PF havia formalmente instaurado o inquérito.",
+    "defense": "A campanha de Flávio negou ter recebido financiamento ou estrutura estrangeira. Pedro Sang negou ter trabalhado oficialmente para a campanha e disse não integrar a Rockbridge; Tallis Gomes e Sang também negaram interesse em explorar minerais brasileiros em caso de vitória.",
+    "limit": "A abertura do inquérito não comprova ingresso de recursos estrangeiros, manipulação de plataformas ou participação consciente de Flávio. A decisão pública delimita fatos e possíveis atores, mas não o designa como autor de crime nem informa o número do inquérito policial. A apuração criminal é distinta das AIJEs eleitorais sobre redes sociais e pressão externa.",
+    "events": [
+      {
+        "date": "2026-10-27",
+        "title": "STF determina inquérito separado",
+        "text": "Flávio Dino requisitou à PF investigação dos possíveis fluxos estrangeiros, serviços, publicidade e interferência algorítmica ligados à campanha."
+      },
+      {
+        "date": "2026-11-10",
+        "title": "Instauração formal confirmada",
+        "text": "A CNN informou que a PF havia aberto o inquérito determinado pelo STF."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-10-27",
+        "title": "Dino manda PF apurar interferência externa no processo eleitoral",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/dino-manda-pf-apurar-interferencia-externa-no-processo-eleitoral",
+        "type": "press",
+        "note": "Registra a ordem judicial, o vínculo com a campanha e a necessidade de procedimento próprio."
+      },
+      {
+        "publisher": "STF / decisão reproduzida no Jusbrasil",
+        "date": "2026-10-27",
+        "title": "Decisão que requisita inquérito policial em autos apartados",
+        "url": "https://www.jusbrasil.com.br/jurisprudencia/stf/7739125432/inteiro-teor-7739125433",
+        "type": "press",
+        "note": "Reprodução da decisão assinada por Flávio Dino; usada para delimitar os fatos a apurar e os limites da imputação."
+      },
+      {
+        "publisher": "CNN Brasil",
+        "date": "2026-11-10",
+        "title": "PF instaura inquérito sobre possível verba estrangeira na campanha",
+        "url": "https://www.cnnbrasil.com.br/politica/pf-instaura-inquerito-sobre-uso-de-verba-estrangeira-na-campanha-de-flavio/",
+        "type": "press",
+        "note": "Confirma a instauração formal e registra a negativa da campanha."
       }
     ]
   },

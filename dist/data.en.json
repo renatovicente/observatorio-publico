@@ -89,14 +89,14 @@
     "category": "Criminal",
     "court": "STF · Federal Police",
     "state": "investigacao",
-    "status": "Sealed inquiry remains in progress",
+    "status": "Inquiry ongoing; PGR supports extension",
     "role": "Under investigation",
-    "updated": "2026-11-11",
+    "updated": "2026-11-17",
     "identifier": "Petition linked to Inquiry 5.026",
-    "summary": "The Federal Police are investigating possible irregularities in Daniel Vorcaro’s financing of the Jair Bolsonaro biopic. Flávio’s inclusion as a subject of investigation was authorized in July 2026; in November, the sealed inquiry was again confirmed as ongoing.",
-    "details": "The investigation concerns suspected money laundering, unlawful transfers of funds abroad and corruption. André Mendonça’s authorization, supported by the Prosecutor General’s Office (PGR), became public in September. In October, the Federal Police requested another 90 days for analysis and international cooperation. On 11 November, Aos Fatos reported after checking with the STF and Federal Police that the inquiry had not been closed and remained ongoing under seal.",
-    "defense": "Flávio acknowledged seeking funding for the film and says the financing was private and lawful.",
-    "limit": "Confirmation that the inquiry remains ongoing does not establish whether the extension request was formally granted or disclose steps protected by the seal. No conviction was located. The separate examination of parliamentary budget allocations related to the production company should not automatically be conflated with this inquiry.",
+    "summary": "The Federal Police are investigating possible irregularities in Daniel Vorcaro’s financing of the Jair Bolsonaro biopic. Flávio’s inclusion as a subject of investigation was authorized in July 2026; on 17 November, the Prosecutor General’s Office supported the Federal Police request for another 90 days of investigation.",
+    "details": "The investigation concerns suspected money laundering, unlawful transfers of funds abroad and corruption. André Mendonça’s authorization, supported by the Prosecutor General’s Office (PGR), became public in September. In October, the Federal Police requested another 90 days to complete accounting examinations, analyse documents and await US cooperation concerning the financial records of foreign entities. On 17 November, Paulo Gonet said he saw no impediment to the requested extension.",
+    "defense": "Flávio acknowledged seeking funding for the film and says the financing was private and lawful and that he agreed no improper benefit with Daniel Vorcaro.",
+    "limit": "The PGR’s favourable opinion does not establish that the STF has granted the extension or anticipate the outcome of the investigative steps. The inquiry remains sealed and no conviction was located. The separate examination of parliamentary budget allocations related to the production company should not automatically be conflated with this inquiry.",
     "events": [
       {
         "date": "2026-07-22",
@@ -112,6 +112,11 @@
         "date": "2026-11-11",
         "title": "Continuation confirmed",
         "text": "A fact-check recorded that the inquiry remained ongoing and under seal."
+      },
+      {
+        "date": "2026-11-17",
+        "title": "PGR supports extension",
+        "text": "Paulo Gonet supported another 90 days for examinations and international cooperation."
       }
     ],
     "sources": [
@@ -146,6 +151,14 @@
         "url": "https://www.aosfatos.org/noticias/pf-investigacao-repasses-vorcaro-dark-horse/",
         "type": "press",
         "note": "Fact-check by Luiza Vezzá; the STF and Federal Police confirmed the seal and absence of closure."
+      },
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-11-17",
+        "title": "PGR supports a 90-day extension in the Dark Horse case",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pgr-e-a-favor-de-prorrogacao-de-investigacao-do-caso-dark-horse",
+        "type": "press",
+        "note": "Records the PGR opinion, the pending investigative steps and Flávio’s public response."
       }
     ]
   },
@@ -155,14 +168,14 @@
     "category": "Criminal",
     "court": "STF · Federal Police",
     "state": "investigacao",
-    "status": "Ongoing investigation; passport appeal scheduled",
+    "status": "Appeal under judgment; rapporteur maintains restrictions",
     "role": "Under investigation",
-    "updated": "2026-11-13",
+    "updated": "2026-11-20",
     "identifier": "STF Petition 16,877/DF",
-    "summary": "An inquiry separate from Dark Horse is examining suspected money laundering and unlawful transfers abroad. The Federal Police confirmed travel and contact restrictions and said it is investigating the circumstances of the alleged breach; the STF scheduled the defense appeal concerning the passport for 20–30 November.",
-    "details": "The inquiry arose from an investigation into payments and betting in Rio Grande do Sul. According to news reports, the Federal Police are examining whether Flávio held an economic interest in companies linked to Willer Tomaz. On 28 October, the Federal Police said his Brazilian passports had been cancelled, that any foreign travel documents had not been surrendered by the deadline and that no official departure through a migration checkpoint had been found. On 13 November, Cármen Lúcia scheduled the First Panel’s virtual hearing of the appeal against the seizure and cancellation of the passport for 20–30 November.",
+    "summary": "An inquiry separate from Dark Horse is examining suspected money laundering and unlawful transfers abroad. In the virtual hearing of the defense appeal, Alexandre de Moraes voted to maintain the cancellation of the passports and the ban on contact with Willer Tomaz; the remaining votes were still pending.",
+    "details": "The inquiry arose from an investigation into payments and betting in Rio Grande do Sul. According to news reports, the Federal Police are examining whether Flávio held an economic interest in companies linked to Willer Tomaz. On 28 October, the Federal Police said his Brazilian passports had been cancelled and that it was investigating the alleged breach of the restrictions. On 20 November, Moraes opened the virtual hearing by voting to dismiss the appeal and maintain the restrictions on the ground of risk to the inquiry; the hearing remains scheduled to run until 30 November.",
     "defense": "Flávio denies holding a joint account, having an ownership stake or committing wrongdoing. His defense sought Alexandre de Moraes’s removal as rapporteur, reassignment to André Mendonça and revocation of the restrictions; it argued that friendship explained travel and contacts, that Santander had not confirmed Flávio’s participation in the account mentioned and that the restrictions lacked justification. Willer Tomaz also denies wrongdoing.",
-    "limit": "Scheduling the appeal does not anticipate its outcome or close the inquiry. The interim restrictions and the inquiry into their alleged breach do not constitute a conviction. The Federal Police clarified that restrictions on travel documents alone do not make a person a fugitive or authorize arrest. The case is sealed. Tomaz’s involvement in the INSS case does not automatically make Flávio a subject of that investigation.",
+    "limit": "The rapporteur’s vote is not a final panel outcome and does not close the appeal or the inquiry. The interim restrictions and the inquiry into their alleged breach do not constitute a conviction. The Federal Police clarified that restrictions on travel documents alone do not make a person a fugitive or authorize arrest. The case is sealed. Tomaz’s involvement in the INSS case does not automatically make Flávio a subject of that investigation.",
     "events": [
       {
         "date": "2026-10-16",
@@ -187,7 +200,12 @@
       {
         "date": "2026-11-13",
         "title": "Appeal scheduled",
-        "text": "The First Panel scheduled the virtual hearing of the appeal concerning the seizure and cancellation of the passport for 20–30 November."
+        "text": "The First Panel scheduled the virtual hearing of the appeal concerning the restrictions for 20–30 November."
+      },
+      {
+        "date": "2026-11-20",
+        "title": "Rapporteur votes to maintain restrictions",
+        "text": "Alexandre de Moraes voted to dismiss the appeal and retain the cancellation of the passports and the ban on contact with Tomaz."
       }
     ],
     "sources": [
@@ -246,6 +264,66 @@
         "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/13/carmen-marca-julgamento-de-recurso-de-flavio-sobre-passaporte.ghtm",
         "type": "press",
         "note": "Report by Malu Vaz; virtual hearing scheduled for 20–30 November."
+      },
+      {
+        "publisher": "Folha de S.Paulo",
+        "date": "2026-11-20",
+        "title": "Moraes votes to maintain cancelled passports and contact restriction",
+        "url": "https://www1.folha.uol.com.br/poder/2026/11/moraes-vota-no-stf-para-manter-passaportes-de-flavio-bolsonaro-cancelados.shtml",
+        "type": "press",
+        "note": "Records the first vote; virtual hearing scheduled to run until 30 November."
+      }
+    ]
+  },
+  {
+    "id": "interferencia-estrangeira-rockbridge-2026",
+    "title": "Inquiry into possible foreign financing and interference in the campaign",
+    "category": "Criminal",
+    "court": "STF · Federal Police",
+    "state": "investigacao",
+    "status": "Police inquiry opened; investigation ongoing",
+    "role": "Direct subject of the investigation into his own campaign",
+    "updated": "2026-11-10",
+    "summary": "The Federal Police opened an inquiry, by order of Justice Flávio Dino, into the possible foreign origin of funds, services or other benefits for Flávio’s presidential campaign, as well as possible activity by the Rockbridge Network and deliberate asymmetries by digital platforms.",
+    "details": "On 27 October, Dino ordered separate records to investigate the criminal aspects of information submitted to the STF. The decision requires examination of the origin, movement and destination of foreign resources; payments and advertising attributed to foreign profiles; possible knowing participation by people in Brazil; contacts with the Rockbridge Network; interests in critical minerals; and algorithmic manipulation. On 10 November, CNN confirmed that the Federal Police had formally opened the inquiry.",
+    "defense": "Flávio’s campaign denied receiving foreign financing or organisational support. Pedro Sang denied working officially for the campaign and said he was not part of Rockbridge; Tallis Gomes and Sang also denied an interest in exploiting Brazilian minerals in the event of an electoral victory.",
+    "limit": "Opening the inquiry does not establish that foreign resources entered the campaign, that platforms were manipulated or that Flávio knowingly participated. The public ruling defines facts and possible actors but does not designate him as the author of an offence or disclose the police inquiry number. The criminal inquiry is separate from the electoral AIJEs concerning social networks and foreign pressure.",
+    "events": [
+      {
+        "date": "2026-10-27",
+        "title": "STF orders a separate inquiry",
+        "text": "Justice Flávio Dino required the Federal Police to investigate possible foreign flows, services, advertising and algorithmic interference connected to the campaign."
+      },
+      {
+        "date": "2026-11-10",
+        "title": "Formal opening confirmed",
+        "text": "CNN reported that the Federal Police had opened the inquiry ordered by the STF."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-10-27",
+        "title": "Dino orders Federal Police inquiry into foreign interference in the electoral process",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/dino-manda-pf-apurar-interferencia-externa-no-processo-eleitoral",
+        "type": "press",
+        "note": "Records the court order, its link to the campaign and the requirement for separate proceedings."
+      },
+      {
+        "publisher": "STF / decisão reproduzida no Jusbrasil",
+        "date": "2026-10-27",
+        "title": "Ruling requiring a police inquiry in separate records",
+        "url": "https://www.jusbrasil.com.br/jurisprudencia/stf/7739125432/inteiro-teor-7739125433",
+        "type": "press",
+        "note": "Reproduction of the ruling signed by Justice Flávio Dino; used to define the matters under investigation and the limits of the allegation."
+      },
+      {
+        "publisher": "CNN Brasil",
+        "date": "2026-11-10",
+        "title": "Federal Police open inquiry into possible foreign funds in the campaign",
+        "url": "https://www.cnnbrasil.com.br/politica/pf-instaura-inquerito-sobre-uso-de-verba-estrangeira-na-campanha-de-flavio/",
+        "type": "press",
+        "note": "Confirms the formal opening and records the campaign’s denial."
       }
     ]
   },
