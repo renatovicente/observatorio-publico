@@ -328,6 +328,51 @@
     ]
   },
   {
+    "id": "emendas-adpf-854-2026",
+    "title": "Suspensão cautelar das emendas ao Orçamento de 2027",
+    "category": "Parlamentar",
+    "court": "Supremo Tribunal Federal",
+    "state": "decisao",
+    "status": "Emendas suspensas cautelarmente; esclarecimentos pendentes",
+    "role": "Alvo direto de medida cautelar na ADPF",
+    "updated": "2026-11-27",
+    "identifier": "STF ADPF 854 · Petição 48.708/2026",
+    "summary": "Flávio Dino suspendeu a tramitação e qualquer ato de execução de 14 emendas individuais de Flávio ao Orçamento de 2027, no total de R$ 79,3 milhões, até que o Senado e o parlamentar prestem esclarecimentos.",
+    "details": "A petição questionou a apresentação das emendas entre 6 e 23 de novembro, quando Flávio estava nos Estados Unidos. A decisão determinou ao Senado que informe as condições atuais do exercício do mandato e entregue recibos, espelhos e registros do sistema Lexor, com usuários, horários, endereços IP e geolocalização. Flávio foi intimado por edital e pode se manifestar no mesmo prazo de cinco dias.",
+    "defense": "A decisão assegurou prazo para manifestação de Flávio. Não foi localizada resposta específica do senador ou de sua defesa até o encerramento desta pesquisa.",
+    "limit": "A suspensão é cautelar e busca preservar o processo orçamentário; não é condenação criminal nem decisão definitiva sobre a validade das emendas. O relator afirmou que a alegada evasão, se confirmada, pode configurar quebra de decoro, sem decidir essa questão. A análise definitiva ocorrerá após os esclarecimentos e poderá ser submetida ao Plenário.",
+    "events": [
+      {
+        "date": "2026-11-26",
+        "title": "Petição apresenta fato novo",
+        "text": "Petição na ADPF 854 questionou as emendas protocoladas durante a permanência do senador no exterior."
+      },
+      {
+        "date": "2026-11-27",
+        "title": "STF suspende as emendas",
+        "text": "O relator interrompeu cautelarmente a tramitação e a execução das 14 emendas e abriu prazo para esclarecimentos."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "STF",
+        "date": "2026-11-27",
+        "title": "Decisão na ADPF 854 suspende cautelarmente as emendas",
+        "url": "https://portal.stf.jus.br/processos/downloadPeca.asp?ext=.pdf&id=15392623823",
+        "type": "official",
+        "note": "Íntegra da decisão assinada por Flávio Dino."
+      },
+      {
+        "publisher": "STF",
+        "date": "2026-11-27",
+        "title": "Relator suspende tramitação de emendas indicadas por Flávio Bolsonaro",
+        "url": "https://noticias.stf.jus.br/postsnoticias/relator-suspende-tramitacao-de-emendas-parlamentares-indicadas-por-flavio-bolsonaro/",
+        "type": "official",
+        "note": "Notícia institucional resume o alcance cautelar e o prazo de manifestação."
+      }
+    ]
+  },
+  {
     "id": "cpi-pandemia",
     "title": "Desdobramento da CPI da Pandemia",
     "category": "Criminal",
@@ -377,17 +422,18 @@
   },
   {
     "id": "calunia-lula",
-    "title": "Postagens sobre Lula: apuração de calúnia",
+    "title": "Postagens sobre Lula: denúncia por calúnia",
     "category": "Criminal",
     "court": "STF · Polícia Federal · PGR",
     "state": "investigacao",
-    "status": "Relatório policial; sem decisão final localizada",
-    "role": "Investigado",
-    "updated": "2026-07-28",
-    "summary": "A PF concluiu, em junho de 2026, que postagens de Flávio configurariam calúnia contra Lula. Em julho, a defesa apresentou esclarecimentos e o caso voltou à PGR.",
-    "details": "A investigação trata de publicações de janeiro de 2026. A conclusão policial sobre a existência de crime não é uma condenação. Em 28/07, Moraes devolveu os autos à PGR para manifestação após esclarecimentos escritos.",
-    "defense": "A defesa sustenta que houve comentário político e previsão sobre o futuro, e que a referência a crimes dizia respeito a Nicolás Maduro, sem imputação falsa específica a Lula.",
-    "limit": "Não foram confirmados denúncia criminal recebida ou julgamento final neste levantamento.",
+    "status": "Denúncia apresentada; resposta prévia pendente",
+    "role": "Denunciado; denúncia ainda não recebida",
+    "updated": "2026-11-20",
+    "identifier": "STF Inquérito 5.045",
+    "summary": "A PGR denunciou Flávio por calúnia contra Lula em razão de uma postagem de janeiro de 2026. Alexandre de Moraes determinou a notificação por edital para apresentação de resposta prévia; a Primeira Turma ainda deverá decidir se recebe a denúncia.",
+    "details": "A PF concluiu a investigação em junho. Em 18 de novembro, a PGR apresentou denúncia, sustentando que a postagem atribuiu a Lula crimes relacionados às acusações dos Estados Unidos contra Nicolás Maduro. Em despacho de 20 de novembro, Moraes abriu prazo de 15 dias para resposta e determinou a notificação por edital, publicada em 23 de novembro.",
+    "defense": "Antes da denúncia, a defesa sustentou que a postagem continha comentário político e previsão sobre o futuro, e que a referência a crimes dizia respeito a Nicolás Maduro, sem imputação falsa específica a Lula. Ainda não foi localizada resposta prévia à denúncia.",
+    "limit": "A apresentação da denúncia não torna Flávio réu e não equivale a condenação. O recebimento ou a rejeição caberá à Primeira Turma após a resposta. O despacho de notificação não decidiu o mérito da acusação.",
     "events": [
       {
         "date": "2026-06-26",
@@ -398,6 +444,16 @@
         "date": "2026-07-28",
         "title": "Esclarecimentos da defesa",
         "text": "Autos remetidos novamente à PGR."
+      },
+      {
+        "date": "2026-11-18",
+        "title": "PGR apresenta denúncia",
+        "text": "A Procuradoria-Geral da República acusou Flávio de calúnia contra Lula."
+      },
+      {
+        "date": "2026-11-20",
+        "title": "Resposta prévia determinada",
+        "text": "Moraes determinou a notificação por edital e prazo de 15 dias para a defesa responder antes da análise do recebimento."
       }
     ],
     "sources": [
@@ -416,6 +472,22 @@
         "url": "https://www.band.com.br/politica/eleicoes/defesa-de-flavio-cita-investigacao-fragil-em-caso-de-calunia-contra-lula",
         "type": "press",
         "note": ""
+      },
+      {
+        "publisher": "STF",
+        "date": "2026-11-20",
+        "title": "Despacho no Inquérito 5.045 registra a denúncia e determina resposta prévia",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7569870",
+        "type": "official",
+        "note": "Andamentos oficiais registram a denúncia de 18/11 e o despacho assinado em 20/11."
+      },
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-11-23",
+        "title": "Moraes determina citação de Flávio sobre denúncia de calúnia contra Lula",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-determina-citacao-de-flavio-sobre-calunia-contra-lula",
+        "type": "press",
+        "note": "Reportagem de André Richter; esclarece que a Turma ainda decidirá sobre o recebimento."
       }
     ]
   },
@@ -1446,6 +1518,46 @@
         "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/06/tse-abre-3-acoes-contra-flavio-por-milicias-filme-e-pressao-nos-eua.ghtm",
         "type": "press",
         "note": ""
+      }
+    ]
+  },
+  {
+    "id": "aije-plataformas-meta-x-2026",
+    "title": "AIJE sobre tratamento das candidaturas pela Meta e pelo X",
+    "category": "Eleitoral",
+    "court": "Tribunal Superior Eleitoral",
+    "state": "investigacao",
+    "status": "AIJE admitida; diligências técnicas em curso",
+    "role": "Investigado com o candidato a vice",
+    "updated": "2026-10-22",
+    "identifier": "TSE AIJE 0603276-73.2026.6.00.0000",
+    "summary": "O TSE admitiu ação que atribui à campanha de Flávio possível benefício por tratamento desigual de conteúdos, anúncios e ferramentas de inteligência artificial da Meta e do X.",
+    "details": "A ação da Coligação Brasil Pronto pra Mais alega abuso do poder econômico e uso indevido dos meios de comunicação. O corregedor determinou esclarecimentos técnicos das plataformas sobre recomendação, moderação, impulsionamento, traduções, anúncios e o Grok, além de defesa dos candidatos em cinco dias. Parte das cautelares foi negada ou adiada até a entrega das informações.",
+    "defense": "Não foi localizada manifestação específica de Flávio ou de sua campanha sobre esta AIJE. A Meta apresentou esclarecimentos técnicos em resposta à decisão, sem que isso substitua a defesa dos candidatos.",
+    "limit": "O recebimento da ação e as diligências não comprovam tratamento privilegiado, irregularidade das plataformas ou responsabilidade de Flávio. A própria decisão registrou que os elementos iniciais justificavam investigar, mas não permitiam confirmar as acusações. Esta AIJE é distinta do inquérito criminal sobre possível financiamento estrangeiro.",
+    "events": [
+      {
+        "date": "2026-10-22",
+        "title": "AIJE admitida",
+        "text": "O corregedor recebeu a ação, requisitou dados da Meta e do X e abriu prazo para defesa dos candidatos."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "TSE",
+        "date": "2026-10-23",
+        "title": "Corregedor dá 24 horas para Meta e X explicarem possível tratamento desigual",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/corregedor-do-tse-da-24-horas-para-meta-e-x-explicarem-possivel-tratamento-desigual-de-candidaturas-nas-redes",
+        "type": "official",
+        "note": "Notícia institucional identifica o processo, o recebimento da AIJE, as diligências e as cautelares negadas ou adiadas."
+      },
+      {
+        "publisher": "Congresso em Foco",
+        "date": "2026-10-23",
+        "title": "Cueva cobra esclarecimentos da Meta sobre favorecimento a Flávio",
+        "url": "https://www.congressoemfoco.com.br/noticia/123549/cueva-cobra-esclarecimentos-da-meta-sobre-favorecimento-a-flavio",
+        "type": "press",
+        "note": "Reportagem identificada complementa o alcance da decisão e ressalva que a abertura não comprova as acusações."
       }
     ]
   },

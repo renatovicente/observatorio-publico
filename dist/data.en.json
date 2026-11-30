@@ -328,6 +328,51 @@
     ]
   },
   {
+    "id": "emendas-adpf-854-2026",
+    "title": "Interim suspension of 2027 budget allocations",
+    "category": "Parliamentary",
+    "court": "Federal Supreme Court (STF)",
+    "state": "decisao",
+    "status": "Allocations suspended on an interim basis; explanations pending",
+    "role": "Direct subject of an interim measure in the ADPF",
+    "updated": "2026-11-27",
+    "identifier": "STF ADPF 854 · Petition 48,708/2026",
+    "summary": "Justice Flávio Dino suspended the processing and any implementation of 14 individual budget allocations submitted by Flávio for the 2027 Budget, totalling R$79.3 million, until the Senate and the senator provide explanations.",
+    "details": "The petition challenged the submission of the allocations between 6 and 23 November, while Flávio was in the United States. The ruling required the Senate to explain the current conditions under which he was exercising his mandate and to provide receipts, records and Lexor system logs identifying users, times, IP addresses and geolocation. Flávio was served by public notice and may respond within the same five-day period.",
+    "defense": "The ruling allowed Flávio time to respond. No specific response from the senator or his defense was found by the close of this review.",
+    "limit": "The suspension is interim and is intended to protect the budgetary process; it is neither a criminal conviction nor a final ruling on the validity of the allocations. The rapporteur said the alleged evasion, if confirmed, could constitute a breach of parliamentary ethics, without deciding that issue. A final examination will follow the explanations and may be submitted to the full Court.",
+    "events": [
+      {
+        "date": "2026-11-26",
+        "title": "Petition presents a new fact",
+        "text": "A petition in ADPF 854 challenged allocations submitted while the senator was abroad."
+      },
+      {
+        "date": "2026-11-27",
+        "title": "STF suspends the allocations",
+        "text": "The rapporteur halted the processing and implementation of the 14 allocations on an interim basis and opened a period for explanations."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "STF",
+        "date": "2026-11-27",
+        "title": "Ruling in ADPF 854 suspends the allocations on an interim basis",
+        "url": "https://portal.stf.jus.br/processos/downloadPeca.asp?ext=.pdf&id=15392623823",
+        "type": "official",
+        "note": "Full ruling signed by Justice Flávio Dino."
+      },
+      {
+        "publisher": "STF",
+        "date": "2026-11-27",
+        "title": "Rapporteur suspends processing of budget allocations submitted by Flávio Bolsonaro",
+        "url": "https://noticias.stf.jus.br/postsnoticias/relator-suspende-tramitacao-de-emendas-parlamentares-indicadas-por-flavio-bolsonaro/",
+        "type": "official",
+        "note": "The institutional report summarizes the interim scope and the period allowed for a response."
+      }
+    ]
+  },
+  {
     "id": "cpi-pandemia",
     "title": "Follow-up to the parliamentary COVID-19 inquiry",
     "category": "Criminal",
@@ -377,17 +422,18 @@
   },
   {
     "id": "calunia-lula",
-    "title": "Posts about Lula: investigation into false criminal allegations",
+    "title": "Posts about Lula: criminal complaint alleging calúnia",
     "category": "Criminal",
     "court": "STF · Federal Police · PGR",
     "state": "investigacao",
-    "status": "Police report; no final ruling located",
-    "role": "Under investigation",
-    "updated": "2026-07-28",
-    "summary": "In June 2026, the Federal Police concluded that Flávio’s posts could constitute calúnia, the offense of falsely accusing someone of a crime, against Lula. In July, the defense submitted explanations and the case returned to the Prosecutor General’s Office.",
-    "details": "The investigation concerns posts from January 2026. A police conclusion that an offense occurred is not a conviction. On 28 July, Moraes sent the case back to the PGR for its position following written explanations.",
-    "defense": "The defense argues that the posts were political commentary and predictions about the future, and that the reference to crimes concerned Nicolás Maduro, without a specific false accusation against Lula.",
-    "limit": "This review did not confirm that a court had accepted a criminal complaint or issued a final judgment.",
+    "status": "Criminal complaint filed; preliminary response pending",
+    "role": "Subject of a criminal complaint; complaint not yet accepted by the Court",
+    "updated": "2026-11-20",
+    "identifier": "STF Inquiry 5,045",
+    "summary": "The Prosecutor General’s Office filed a criminal complaint alleging that Flávio committed calúnia, the offense of falsely accusing someone of a crime, against Lula in a January 2026 post. Alexandre de Moraes ordered service by public notice for a preliminary response; the STF First Panel must still decide whether to accept the complaint.",
+    "details": "The Federal Police completed the investigation in June. On 18 November, the PGR filed the complaint, alleging that the post attributed to Lula crimes connected with the United States’ accusations against Nicolás Maduro. In a ruling dated 20 November, Moraes allowed 15 days for a response and ordered service by public notice, which was published on 23 November.",
+    "defense": "Before the complaint was filed, the defense argued that the post contained political commentary and a prediction about the future, and that the references to crimes concerned Nicolás Maduro without a specific false accusation against Lula. No preliminary response to the complaint was located.",
+    "limit": "Filing the criminal complaint does not make Flávio a defendant and is not a conviction. The First Panel will decide whether to accept or reject it after the response. The service ruling did not decide the merits of the allegation.",
     "events": [
       {
         "date": "2026-06-26",
@@ -398,6 +444,16 @@
         "date": "2026-07-28",
         "title": "Defense explanations submitted",
         "text": "The case was sent back to the PGR."
+      },
+      {
+        "date": "2026-11-18",
+        "title": "PGR files criminal complaint",
+        "text": "The Prosecutor General’s Office accused Flávio of calúnia against Lula."
+      },
+      {
+        "date": "2026-11-20",
+        "title": "Preliminary response ordered",
+        "text": "Moraes ordered service by public notice and allowed 15 days for the defense to respond before the Court considers accepting the complaint."
       }
     ],
     "sources": [
@@ -416,6 +472,22 @@
         "url": "https://www.band.com.br/politica/eleicoes/defesa-de-flavio-cita-investigacao-fragil-em-caso-de-calunia-contra-lula",
         "type": "press",
         "note": ""
+      },
+      {
+        "publisher": "STF",
+        "date": "2026-11-20",
+        "title": "Ruling in Inquiry 5,045 records the complaint and orders a preliminary response",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7569870",
+        "type": "official",
+        "note": "The official docket records the complaint filed on 18 November and the ruling signed on 20 November."
+      },
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-11-23",
+        "title": "Moraes orders service on Flávio concerning criminal complaint alleging calúnia against Lula",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-determina-citacao-de-flavio-sobre-calunia-contra-lula",
+        "type": "press",
+        "note": "Report by André Richter; it explains that the Panel must still decide whether to accept the complaint."
       }
     ]
   },
@@ -1446,6 +1518,46 @@
         "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/06/tse-abre-3-acoes-contra-flavio-por-milicias-filme-e-pressao-nos-eua.ghtm",
         "type": "press",
         "note": ""
+      }
+    ]
+  },
+  {
+    "id": "aije-plataformas-meta-x-2026",
+    "title": "AIJE on Meta and X’s treatment of the candidacies",
+    "category": "Electoral",
+    "court": "Superior Electoral Court (TSE)",
+    "state": "investigacao",
+    "status": "AIJE admitted; technical inquiries ongoing",
+    "role": "Under investigation with his running mate",
+    "updated": "2026-10-22",
+    "identifier": "TSE AIJE 0603276-73.2026.6.00.0000",
+    "summary": "The TSE admitted an action alleging that Flávio’s campaign may have benefited from unequal treatment of content, advertising and artificial-intelligence tools by Meta and X.",
+    "details": "The action filed by the Brasil Pronto pra Mais coalition alleges abuse of economic power and misuse of the media. The Electoral Inspector General required technical explanations from the platforms concerning recommendations, moderation, boosting, translations, advertisements and Grok, and gave the candidates five days to respond. Some interim requests were denied or deferred until the information was provided.",
+    "defense": "No specific response by Flávio or his campaign to this AIJE was located. Meta submitted technical explanations in response to the ruling, which do not replace the candidates’ defense.",
+    "limit": "Admission of the action and the inquiries establish neither preferential treatment, platform wrongdoing nor Flávio’s responsibility. The ruling itself stated that the initial material justified an investigation but did not establish the allegations. This AIJE is separate from the criminal inquiry into possible foreign financing.",
+    "events": [
+      {
+        "date": "2026-10-22",
+        "title": "AIJE admitted",
+        "text": "The Electoral Inspector General admitted the action, requested data from Meta and X and opened a period for the candidates’ defense."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "TSE",
+        "date": "2026-10-23",
+        "title": "Electoral Inspector General gives Meta and X 24 hours to explain possible unequal treatment",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/corregedor-do-tse-da-24-horas-para-meta-e-x-explicarem-possivel-tratamento-desigual-de-candidaturas-nas-redes",
+        "type": "official",
+        "note": "The institutional report identifies the case, admission of the AIJE, the inquiries and the interim requests that were denied or deferred."
+      },
+      {
+        "publisher": "Congresso em Foco",
+        "date": "2026-10-23",
+        "title": "Cueva requests Meta explanations about alleged preferential treatment for Flávio",
+        "url": "https://www.congressoemfoco.com.br/noticia/123549/cueva-cobra-esclarecimentos-da-meta-sobre-favorecimento-a-flavio",
+        "type": "press",
+        "note": "Identified journalism supplements the scope of the ruling and notes that opening the action does not establish the allegations."
       }
     ]
   },
