@@ -168,14 +168,14 @@
     "category": "Criminal",
     "court": "STF · Federal Police",
     "state": "investigacao",
-    "status": "Appeal under judgment; rapporteur maintains restrictions",
+    "status": "Restrictions unanimously upheld; inquiry continues",
     "role": "Under investigation",
-    "updated": "2026-11-20",
+    "updated": "2026-11-30",
     "identifier": "STF Petition 16,877/DF",
-    "summary": "An inquiry separate from Dark Horse is examining suspected money laundering and unlawful transfers abroad. In the virtual hearing of the defense appeal, Alexandre de Moraes voted to maintain the cancellation of the passports and the ban on contact with Willer Tomaz; the remaining votes were still pending.",
-    "details": "The inquiry arose from an investigation into payments and betting in Rio Grande do Sul. According to news reports, the Federal Police are examining whether Flávio held an economic interest in companies linked to Willer Tomaz. On 28 October, the Federal Police said his Brazilian passports had been cancelled and that it was investigating the alleged breach of the restrictions. On 20 November, Moraes opened the virtual hearing by voting to dismiss the appeal and maintain the restrictions on the ground of risk to the inquiry; the hearing remains scheduled to run until 30 November.",
+    "summary": "An inquiry separate from Dark Horse is examining suspected money laundering and unlawful transfers abroad. The STF First Panel unanimously dismissed the defense appeal and maintained the cancellation of the passports, the ban on leaving Brazil and the restriction on contact with Willer Tomaz; the inquiry continues.",
+    "details": "The inquiry arose from an investigation into payments and betting in Rio Grande do Sul. According to news reports, the Federal Police are examining whether Flávio held an economic interest in companies linked to Willer Tomaz. On 28 October, the Federal Police said his Brazilian passports had been cancelled and that it was investigating the alleged breach of the restrictions. In the virtual hearing that ended on 30 November, all four members of the First Panel joined Alexandre de Moraes in dismissing the appeal and maintaining the restrictions on the ground of risk to the inquiry.",
     "defense": "Flávio denies holding a joint account, having an ownership stake or committing wrongdoing. His defense sought Alexandre de Moraes’s removal as rapporteur, reassignment to André Mendonça and revocation of the restrictions; it argued that friendship explained travel and contacts, that Santander had not confirmed Flávio’s participation in the account mentioned and that the restrictions lacked justification. Willer Tomaz also denies wrongdoing.",
-    "limit": "The rapporteur’s vote is not a final panel outcome and does not close the appeal or the inquiry. The interim restrictions and the inquiry into their alleged breach do not constitute a conviction. The Federal Police clarified that restrictions on travel documents alone do not make a person a fugitive or authorize arrest. The case is sealed. Tomaz’s involvement in the INSS case does not automatically make Flávio a subject of that investigation.",
+    "limit": "The ruling maintained interim restrictions and did not close the inquiry or constitute a conviction. The Federal Police clarified that restrictions on travel documents alone do not make a person a fugitive or authorize arrest. The case is sealed. Tomaz’s involvement in the INSS case does not automatically make Flávio a subject of that investigation.",
     "events": [
       {
         "date": "2026-10-16",
@@ -206,6 +206,11 @@
         "date": "2026-11-20",
         "title": "Rapporteur votes to maintain restrictions",
         "text": "Alexandre de Moraes voted to dismiss the appeal and retain the cancellation of the passports and the ban on contact with Tomaz."
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Panel unanimously maintains restrictions",
+        "text": "All four First Panel justices joined the rapporteur and dismissed the defense appeal."
       }
     ],
     "sources": [
@@ -272,6 +277,14 @@
         "url": "https://www1.folha.uol.com.br/poder/2026/11/moraes-vota-no-stf-para-manter-passaportes-de-flavio-bolsonaro-cancelados.shtml",
         "type": "press",
         "note": "Records the first vote; virtual hearing scheduled to run until 30 November."
+      },
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-12-01",
+        "title": "First Panel unanimously maintains passports and restrictions",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados",
+        "type": "press",
+        "note": "Records the panel outcome concluded on 30 November and notes that the measures are interim."
       }
     ]
   },

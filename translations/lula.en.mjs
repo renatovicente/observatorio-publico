@@ -813,13 +813,13 @@ export default {
   "lula-contas-campanha-2026": {
     "title": "2026 presidential campaign accounts",
     "court": "TSE",
-    "status": "Technical review ongoing; further response period opened",
-    "role": "Under review in the examination of his ticket’s accounts",
+    "status": "Accounts approved without reservations",
+    "role": "Respondent; accounts approved",
     "identifier": "Electoral Accounts Proceeding 0601984-53.2026.6.00.0000",
-    "summary": "After the ticket responded, the TSE technical unit set aside a substantial part of the questions, maintained pending issues concerning approximately R$10.4 million and identified additional matters of lower value; Dias Toffoli opened a further period for submissions.",
-    "details": "On 12 November, Dias Toffoli accepted a recommendation from the court’s technical unit and gave the candidates three days to address indications of subcontracting and the operational capacity of suppliers paid with public campaign funds, airline tickets, reimbursements for transport and data concerning paid digital promotion. After the response, the technical unit recognised approximately R$37.5 million previously questioned as declared, but maintained findings concerning R$10,419,658.13 and added questions about donations without bank evidence and resources of unidentified origin totalling approximately R$191,000. The rapporteur opened a further period for the ticket to respond, with no ruling approving or rejecting the accounts.",
+    "summary": "The TSE unanimously approved the Lula-Alckmin ticket’s accounts without reservations. The rapporteur found that the formal or material errors had been corrected or were immaterial overall and recognised the regularity of the funds raised and spent.",
+    "details": "On 12 November, Dias Toffoli had ordered explanations concerning suppliers, airline tickets, reimbursements and paid digital promotion. After the responses and technical review, the rapporteur voted to approve the accounts without reservations. In the extraordinary virtual session on 4 December, all other justices joined the vote. The ruling rejected the Electoral Prosecutor General’s recommendation for approval with reservations and reimbursement of amounts.",
     "defense": "The ticket said the pending issues were formal, that the information remained reliable and transparent and that it had acted in good faith. It said R$44 million was supported by 151 documents and that another R$3.56 million concerned 84 simple-shipment invoices that did not create new expenditure, and requested approval of the accounts.",
-    "limit": "The technical opinion is interim: it set aside some findings, maintained others and does not amount to rejection of the accounts or a criminal conviction. The amounts and further response period were found in identified journalism; the new Asepa opinion in full was not located in an open source.",
+    "limit": "Approval of the accounts is a favourable electoral ruling and closes this record for the visible scope. It is not a general finding concerning separate facts or proceedings. The full judgment was not located in an open source in this review; the outcome was confirmed by the TSE and identified journalism.",
     "events": [
       {
         "title": "Additional information ordered",
@@ -832,6 +832,10 @@ export default {
       {
         "title": "Partial opinion and further response period",
         "text": "The technical unit set aside part of the amounts questioned, maintained pending issues and the rapporteur opened a further opportunity to respond."
+      },
+      {
+        "title": "Accounts approved without reservations",
+        "text": "The TSE unanimously approved the accounts and found no reimbursement was required."
       }
     ],
     "sources": [
@@ -850,6 +854,14 @@ export default {
       {
         "title": "Technical unit reduces questions and rapporteur opens a further response period",
         "note": "Report by Daniel Gullino; records partial acceptance of the explanations, the remaining amounts, new findings and continuation of the review."
+      },
+      {
+        "title": "TSE approves Lula and Alckmin’s accounts without reservations",
+        "note": "Institutional report recording the unanimous outcome, the rapporteur’s reasoning and the case number."
+      },
+      {
+        "title": "TSE approves the Lula-Alckmin ticket’s accounts",
+        "note": "Report by Marcelo Brandão; records the unanimous outcome, the Electoral Prosecutor General’s position and the decision not to require reimbursement."
       }
     ]
   }

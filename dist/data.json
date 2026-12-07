@@ -168,14 +168,14 @@
     "category": "Criminal",
     "court": "STF · Polícia Federal",
     "state": "investigacao",
-    "status": "Recurso em julgamento; relator mantém cautelares",
+    "status": "Cautelares mantidas por unanimidade; inquérito segue",
     "role": "Investigado",
-    "updated": "2026-11-20",
+    "updated": "2026-11-30",
     "identifier": "STF PET 16.877/DF",
-    "summary": "Inquérito distinto de Dark Horse apura suspeitas de lavagem de dinheiro e evasão de divisas. No julgamento virtual do recurso da defesa, Alexandre de Moraes votou por manter o cancelamento dos passaportes e a proibição de contato com Willer Tomaz; os demais votos ainda estavam pendentes.",
-    "details": "A apuração surgiu de investigação sobre pagamentos e apostas no Rio Grande do Sul. Segundo reportagens, a PF examina possível participação econômica de Flávio em empresas ligadas a Willer Tomaz. Em 28/10, a PF informou que os passaportes brasileiros foram cancelados e que investigava o descumprimento das cautelares. Em 20/11, Moraes abriu o julgamento virtual votando por rejeitar o recurso e manter as restrições, sob o fundamento de risco à investigação; a sessão permanece prevista até 30/11.",
+    "summary": "Inquérito distinto de Dark Horse apura suspeitas de lavagem de dinheiro e evasão de divisas. A Primeira Turma do STF rejeitou por unanimidade o recurso da defesa e manteve o cancelamento dos passaportes, a proibição de deixar o país e a restrição de contato com Willer Tomaz; o inquérito continua.",
+    "details": "A apuração surgiu de investigação sobre pagamentos e apostas no Rio Grande do Sul. Segundo reportagens, a PF examina possível participação econômica de Flávio em empresas ligadas a Willer Tomaz. Em 28/10, a PF informou que os passaportes brasileiros foram cancelados e que investigava o descumprimento das cautelares. No julgamento virtual encerrado em 30/11, os quatro integrantes da Primeira Turma acompanharam Alexandre de Moraes para rejeitar o recurso e manter as restrições sob o fundamento de risco à investigação.",
     "defense": "Flávio nega conta conjunta, participação societária e irregularidades. Sua defesa pediu o afastamento de Alexandre de Moraes da relatoria, a redistribuição a André Mendonça e a revogação das cautelares; sustentou que a amizade explicaria viagens e contatos, que o Santander não confirmou participação de Flávio na conta mencionada e que faltava justificativa para as restrições. Willer Tomaz também nega irregularidades.",
-    "limit": "O voto do relator não é resultado colegiado final e não encerra o recurso nem o inquérito. As cautelares e a apuração do descumprimento não são condenação. A PF esclareceu que restrições sobre documentos de viagem, isoladamente, não caracterizam condição de foragido nem autorizam prisão. O processo é sigiloso. O fato de Tomaz ser alvo no caso do INSS não torna Flávio automaticamente investigado naquele procedimento.",
+    "limit": "O julgamento manteve medidas cautelares e não encerrou o inquérito nem representa condenação. A PF esclareceu que restrições sobre documentos de viagem, isoladamente, não caracterizam condição de foragido nem autorizam prisão. O processo é sigiloso. O fato de Tomaz ser alvo no caso do INSS não torna Flávio automaticamente investigado naquele procedimento.",
     "events": [
       {
         "date": "2026-10-16",
@@ -206,6 +206,11 @@
         "date": "2026-11-20",
         "title": "Relator vota por manter restrições",
         "text": "Alexandre de Moraes votou por rejeitar o recurso e conservar o cancelamento dos passaportes e a proibição de contato com Tomaz."
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Turma mantém cautelares por unanimidade",
+        "text": "Os quatro ministros da Primeira Turma acompanharam o relator e rejeitaram o recurso da defesa."
       }
     ],
     "sources": [
@@ -272,6 +277,14 @@
         "url": "https://www1.folha.uol.com.br/poder/2026/11/moraes-vota-no-stf-para-manter-passaportes-de-flavio-bolsonaro-cancelados.shtml",
         "type": "press",
         "note": "Registra o primeiro voto; julgamento virtual previsto até 30 de novembro."
+      },
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-12-01",
+        "title": "Primeira Turma mantém passaportes e restrições por unanimidade",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados",
+        "type": "press",
+        "note": "Registra o resultado colegiado encerrado em 30 de novembro e ressalta que as medidas são cautelares."
       }
     ]
   },

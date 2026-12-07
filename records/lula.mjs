@@ -1234,15 +1234,15 @@ export default [
     "title": "Prestação de contas da campanha presidencial de 2026",
     "category": "Eleitoral",
     "court": "TSE",
-    "state": "investigacao",
-    "status": "Exame técnico em curso; novo prazo para resposta",
-    "role": "Investigado no exame das contas da própria chapa",
-    "updated": "2026-11-19",
+    "state": "encerrado",
+    "status": "Contas aprovadas sem ressalvas",
+    "role": "Representado; contas aprovadas",
+    "updated": "2026-12-04",
     "identifier": "Prestação de Contas Eleitorais 0601984-53.2026.6.00.0000",
-    "summary": "Após a resposta da chapa, a área técnica do TSE afastou parte relevante dos questionamentos, manteve pendências sobre aproximadamente R$ 10,4 milhões e apontou questões adicionais de menor valor; Dias Toffoli abriu novo prazo para manifestação.",
-    "details": "Em 12 de novembro, Dias Toffoli acolheu recomendação da área técnica e deu três dias para esclarecer indícios de subcontratação e capacidade operacional de fornecedores pagos com Fundo Eleitoral, passagens aéreas, ressarcimentos por transporte e dados sobre impulsionamento digital. Após a resposta, os técnicos reconheceram como declarados cerca de R$ 37,5 milhões antes questionados, mas mantiveram apontamentos sobre R$ 10.419.658,13 e acrescentaram questões relativas a doações sem comprovante bancário e recursos de origem não identificada, somando cerca de R$ 191 mil. O relator abriu novo prazo para a chapa, sem decisão sobre aprovação ou rejeição das contas.",
+    "summary": "O TSE aprovou por unanimidade e sem ressalvas as contas da chapa Lula-Alckmin. O relator considerou que as falhas formais ou materiais foram corrigidas ou eram irrelevantes no conjunto e reconheceu a regularidade da arrecadação e dos gastos.",
+    "details": "Em 12 de novembro, Dias Toffoli havia determinado esclarecimentos sobre fornecedores, passagens, ressarcimentos e impulsionamento digital. Depois das respostas e do exame técnico, o relator votou pela aprovação sem ressalvas. Na sessão virtual extraordinária de 4 de dezembro, os demais ministros acompanharam o voto por unanimidade. A decisão afastou a recomendação de aprovação com ressalvas e de devolução de valores formulada pela Procuradoria-Geral Eleitoral.",
     "defense": "A chapa afirmou que as pendências são formais, que os dados permanecem confiáveis e transparentes e que agiu de boa-fé. Disse que R$ 44 milhões estão amparados por 151 documentos e que outros R$ 3,56 milhões correspondem a notas de simples remessa, sem nova despesa, e pediu a homologação das contas.",
-    "limit": "O parecer técnico é intermediário: afastou parte dos apontamentos, manteve outros e não representa rejeição das contas nem condenação criminal. Os valores e o novo prazo foram localizados em jornalismo identificado; o novo parecer completo da Asepa não foi localizado em fonte aberta.",
+    "limit": "A aprovação das contas é decisão eleitoral favorável e encerra esta ficha no recorte visível. Não equivale a declaração geral sobre fatos ou procedimentos distintos. O acórdão completo não foi localizado em fonte aberta nesta revisão; a decisão foi confirmada pelo TSE e por jornalismo identificado.",
     "events": [
       {
         "date": "2026-11-12",
@@ -1258,6 +1258,11 @@ export default [
         "date": "2026-11-19",
         "title": "Parecer parcial e novo prazo",
         "text": "A área técnica afastou parte dos valores questionados, manteve pendências e o relator abriu nova oportunidade de resposta."
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Contas aprovadas sem ressalvas",
+        "text": "O TSE aprovou as contas por unanimidade e afastou a necessidade de devolução de valores."
       }
     ],
     "sources": [
@@ -1292,6 +1297,22 @@ export default [
         "url": "https://veja.abril.com.br/brasil/a-vitoria-parcial-da-campanha-de-lula-na-prestacao-de-contas-no-tse/",
         "type": "press",
         "note": "Reportagem de Daniel Gullino; registra a aceitação parcial das justificativas, os valores remanescentes, novos apontamentos e a continuidade do exame."
+      },
+      {
+        "publisher": "TSE",
+        "date": "2026-12-04",
+        "title": "TSE aprova contas de Lula e Alckmin sem ressalvas",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/eleicoes-2026-tse-aprova-contas-do-presidente-e-do-vice-presidente-da-republica-eleitos",
+        "type": "official",
+        "note": "Notícia institucional que registra o resultado unânime, o fundamento do relator e o número do processo."
+      },
+      {
+        "publisher": "Agência Brasil",
+        "date": "2026-12-04",
+        "title": "TSE aprova contas da chapa Lula-Alckmin",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
+        "type": "press",
+        "note": "Reportagem de Marcelo Brandão; registra a unanimidade, a manifestação da PGE e a decisão de não exigir devolução."
       }
     ]
   }
