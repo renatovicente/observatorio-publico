@@ -170,12 +170,12 @@
     "state": "investigacao",
     "status": "Cautelares mantidas por unanimidade; inquérito segue",
     "role": "Investigado",
-    "updated": "2026-11-30",
+    "updated": "2026-12-10",
     "identifier": "STF PET 16.877/DF",
     "summary": "Inquérito distinto de Dark Horse apura suspeitas de lavagem de dinheiro e evasão de divisas. A Primeira Turma do STF rejeitou por unanimidade o recurso da defesa e manteve o cancelamento dos passaportes, a proibição de deixar o país e a restrição de contato com Willer Tomaz; o inquérito continua.",
-    "details": "A apuração surgiu de investigação sobre pagamentos e apostas no Rio Grande do Sul. Segundo reportagens, a PF examina possível participação econômica de Flávio em empresas ligadas a Willer Tomaz. Em 28/10, a PF informou que os passaportes brasileiros foram cancelados e que investigava o descumprimento das cautelares. No julgamento virtual encerrado em 30/11, os quatro integrantes da Primeira Turma acompanharam Alexandre de Moraes para rejeitar o recurso e manter as restrições sob o fundamento de risco à investigação.",
-    "defense": "Flávio nega conta conjunta, participação societária e irregularidades. Sua defesa pediu o afastamento de Alexandre de Moraes da relatoria, a redistribuição a André Mendonça e a revogação das cautelares; sustentou que a amizade explicaria viagens e contatos, que o Santander não confirmou participação de Flávio na conta mencionada e que faltava justificativa para as restrições. Willer Tomaz também nega irregularidades.",
-    "limit": "O julgamento manteve medidas cautelares e não encerrou o inquérito nem representa condenação. A PF esclareceu que restrições sobre documentos de viagem, isoladamente, não caracterizam condição de foragido nem autorizam prisão. O processo é sigiloso. O fato de Tomaz ser alvo no caso do INSS não torna Flávio automaticamente investigado naquele procedimento.",
+    "details": "A apuração surgiu de investigação sobre pagamentos e apostas no Rio Grande do Sul. Segundo reportagens, a PF examina possível participação econômica de Flávio em empresas ligadas a Willer Tomaz. Em 28/10, a PF informou que os passaportes brasileiros foram cancelados e que investigava o descumprimento das cautelares. No julgamento virtual encerrado em 30/11, os quatro integrantes da Primeira Turma acompanharam Alexandre de Moraes para rejeitar o recurso e manter as restrições sob o fundamento de risco à investigação. Em 10/12, Flávio e sua defesa voltaram a questionar a origem, a relatoria e o acesso aos autos sigilosos.",
+    "defense": "Flávio nega conta conjunta, participação societária e irregularidades. Sua defesa pediu o afastamento de Alexandre de Moraes da relatoria, a redistribuição a André Mendonça e a revogação das cautelares. Em 10/12, afirmou que o inquérito original não tinha relação com o senador, acusou a apuração de pesca probatória e disse ainda não ter acesso ao documento que, segundo a defesa, autorizaria coleta de dados em nuvem. Willer Tomaz também nega irregularidades.",
+    "limit": "O julgamento manteve medidas cautelares e não encerrou o inquérito nem representa condenação. A PF esclareceu que restrições sobre documentos de viagem, isoladamente, não caracterizam condição de foragido nem autorizam prisão. O processo é sigiloso. A alegação sobre coleta de dados das filhas de Flávio é da defesa e não teve confirmação do STF; a PF não comentou o mérito. O fato de Tomaz ser alvo no caso do INSS não torna Flávio automaticamente investigado naquele procedimento.",
     "events": [
       {
         "date": "2026-10-16",
@@ -211,6 +211,11 @@
         "date": "2026-11-30",
         "title": "Turma mantém cautelares por unanimidade",
         "text": "Os quatro ministros da Primeira Turma acompanharam o relator e rejeitaram o recurso da defesa."
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Defesa volta a questionar o inquérito",
+        "text": "Flávio e seus advogados contestaram a origem e a relatoria da apuração e disseram não ter acesso integral aos autos sigilosos."
       }
     ],
     "sources": [
@@ -285,6 +290,14 @@
         "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados",
         "type": "press",
         "note": "Registra o resultado colegiado encerrado em 30 de novembro e ressalta que as medidas são cautelares."
+      },
+      {
+        "publisher": "UOL",
+        "date": "2026-12-11",
+        "title": "Flávio e defesa questionam investigação e acesso aos autos",
+        "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/flavio-bolsonaro-diz-que-pf-pediu-quebra-de-sigilo-de-filhas-e-cita-moraes.ghtm",
+        "type": "press",
+        "note": "Reportagem de Nino Guimarães e Carlos Catelan; registra a versão da defesa e ressalva que não houve confirmação da alegada coleta de dados das filhas."
       }
     ]
   },
@@ -439,14 +452,14 @@
     "category": "Criminal",
     "court": "STF · Polícia Federal · PGR",
     "state": "investigacao",
-    "status": "Denúncia apresentada; resposta prévia pendente",
+    "status": "Denúncia apresentada; defesa busca acordo e contesta notificação",
     "role": "Denunciado; denúncia ainda não recebida",
-    "updated": "2026-11-20",
+    "updated": "2026-12-09",
     "identifier": "STF Inquérito 5.045",
-    "summary": "A PGR denunciou Flávio por calúnia contra Lula em razão de uma postagem de janeiro de 2026. Alexandre de Moraes determinou a notificação por edital para apresentação de resposta prévia; a Primeira Turma ainda deverá decidir se recebe a denúncia.",
-    "details": "A PF concluiu a investigação em junho. Em 18 de novembro, a PGR apresentou denúncia, sustentando que a postagem atribuiu a Lula crimes relacionados às acusações dos Estados Unidos contra Nicolás Maduro. Em despacho de 20 de novembro, Moraes abriu prazo de 15 dias para resposta e determinou a notificação por edital, publicada em 23 de novembro.",
-    "defense": "Antes da denúncia, a defesa sustentou que a postagem continha comentário político e previsão sobre o futuro, e que a referência a crimes dizia respeito a Nicolás Maduro, sem imputação falsa específica a Lula. Ainda não foi localizada resposta prévia à denúncia.",
-    "limit": "A apresentação da denúncia não torna Flávio réu e não equivale a condenação. O recebimento ou a rejeição caberá à Primeira Turma após a resposta. O despacho de notificação não decidiu o mérito da acusação.",
+    "summary": "A PGR denunciou Flávio por calúnia contra Lula em razão de uma postagem de janeiro de 2026. A defesa manifestou interesse em conhecer os termos de eventual acordo de não persecução penal e contestou a notificação por edital; a Primeira Turma ainda deverá decidir se recebe a denúncia.",
+    "details": "A PF concluiu a investigação em junho. Em 18 de novembro, a PGR apresentou denúncia, sustentando que a postagem atribuiu a Lula crimes relacionados às acusações dos Estados Unidos contra Nicolás Maduro. Moraes determinou a notificação por edital e prazo para resposta prévia. Em 9 de dezembro, a defesa pediu suspensão da tramitação enquanto discute eventual acordo com a PGR e requereu notificação em endereço indicado em Miami por carta rogatória.",
+    "defense": "A defesa sustenta que a postagem continha comentário político e previsão sobre o futuro e que as referências a crimes diziam respeito a Nicolás Maduro, sem imputação falsa específica a Lula. Em 9/12, afirmou que Flávio não está em local incerto, contestou a notificação por edital e declarou interesse em conhecer as condições de eventual acordo de não persecução penal.",
+    "limit": "A apresentação da denúncia não torna Flávio réu e não equivale a condenação. Manifestar interesse em eventual acordo não significa que a PGR o tenha oferecido ou que tenha sido celebrado. O recebimento ou a rejeição da denúncia ainda cabe à Primeira Turma.",
     "events": [
       {
         "date": "2026-06-26",
@@ -467,6 +480,11 @@
         "date": "2026-11-20",
         "title": "Resposta prévia determinada",
         "text": "Moraes determinou a notificação por edital e prazo de 15 dias para a defesa responder antes da análise do recebimento."
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Defesa pede negociação e contesta notificação",
+        "text": "Os advogados manifestaram interesse em eventual acordo, pediram suspensão do caso e requereram notificação em endereço nos Estados Unidos."
       }
     ],
     "sources": [
@@ -501,6 +519,14 @@
         "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-determina-citacao-de-flavio-sobre-calunia-contra-lula",
         "type": "press",
         "note": "Reportagem de André Richter; esclarece que a Turma ainda decidirá sobre o recebimento."
+      },
+      {
+        "publisher": "UOL",
+        "date": "2026-12-09",
+        "title": "Defesa busca acordo com a PGR e pede notificação em Miami",
+        "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/defesa-de-flavio-busca-acordo-com-pgr-e-pede-notificacao-em-miami.ghtm",
+        "type": "press",
+        "note": "Reportagem de Nino Guimarães; registra os pedidos da defesa, não a aceitação de acordo pela PGR ou pelo STF."
       }
     ]
   },
@@ -1571,6 +1597,64 @@
         "url": "https://www.congressoemfoco.com.br/noticia/123549/cueva-cobra-esclarecimentos-da-meta-sobre-favorecimento-a-flavio",
         "type": "press",
         "note": "Reportagem identificada complementa o alcance da decisão e ressalva que a abertura não comprova as acusações."
+      }
+    ]
+  },
+  {
+    "id": "aije-nikolas-marcal-2026",
+    "title": "AIJE sobre atuação digital de Nikolas Ferreira e Pablo Marçal",
+    "category": "Eleitoral",
+    "court": "Tribunal Superior Eleitoral",
+    "state": "investigacao",
+    "status": "AIJE admitida; cautelares referendadas; mérito pendente",
+    "role": "Investigado com o candidato a vice e apoiadores",
+    "updated": "2026-11-12",
+    "identifier": "TSE AIJE 0603123-40.2026.6.00.0000",
+    "summary": "O TSE processa ação que atribui possível benefício à campanha de Flávio por atuação digital coordenada de Nikolas Ferreira e Pablo Marçal. O Plenário referendou por unanimidade as medidas cautelares anteriormente impostas; o mérito da acusação permanece pendente.",
+    "details": "A Coligação Brasil Pronto pra Mais alegou abuso dos poderes político e econômico e uso indevido dos meios de comunicação social. Em 19 e 23 de outubro, o corregedor restringiu republicação de conteúdos já removidos, impulsionamento pago e possível tratamento privilegiado e exigiu preservação de dados e relatórios das plataformas. No julgamento concluído em 12 de novembro, o Plenário referendou as duas decisões liminares; o acórdão foi publicado em 10 de dezembro.",
+    "defense": "As fontes abertas consultadas registram que Flávio e os demais investigados foram chamados a apresentar defesa em cinco dias. Não foi localizada manifestação específica de Flávio nesta AIJE.",
+    "limit": "O referendo manteve medidas cautelares voltadas principalmente aos perfis de Nikolas e Marçal e às plataformas. Não decidiu o mérito, não comprovou atuação coordenada nem estabeleceu responsabilidade de Flávio pelas publicações de terceiros. O acórdão publicado em dezembro documenta julgamento ocorrido em 12 de novembro; por isso, essa é a data de atualização factual da ficha.",
+    "events": [
+      {
+        "date": "2026-10-19",
+        "title": "AIJE admitida e primeiras cautelares",
+        "text": "O corregedor recebeu a ação, abriu prazo de defesa e restringiu republicações e impulsionamento pago ligados aos perfis de Nikolas e Marçal."
+      },
+      {
+        "date": "2026-10-23",
+        "title": "Fiscalização digital ampliada",
+        "text": "Meta e X receberam ordens adicionais de preservação, relatórios e prevenção de tratamento privilegiado até o segundo turno."
+      },
+      {
+        "date": "2026-11-12",
+        "title": "Plenário referenda as cautelares",
+        "text": "O TSE confirmou por unanimidade as decisões liminares, sem julgar a responsabilidade dos investigados no mérito."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "TSE",
+        "date": "2026-10-19",
+        "title": "Corregedor proíbe Nikolas e Marçal de republicar conteúdos removidos",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/corregedor-eleitoral-proibe-nikolas-e-marcal-de-voltar-a-divulgar-conteudos-proibidos-pelo-tse",
+        "type": "official",
+        "note": "Notícia institucional identifica os investigados, a admissão da AIJE, as cautelares e os limites da decisão."
+      },
+      {
+        "publisher": "TSE",
+        "date": "2026-10-24",
+        "title": "Corregedor determina relatórios a cada seis horas sobre publicações",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/corregedor-do-tse-determina-que-meta-e-x-apresentem-relatorios-a-cada-seis-horas-sobre-publicacoes-de-nikolas-e-marcal",
+        "type": "official",
+        "note": "Registra as ordens complementares às plataformas e ressalva a ausência de comprovação de favorecimento algorítmico."
+      },
+      {
+        "publisher": "Vade Mecum Previdenciário",
+        "date": "2026-12-10",
+        "title": "Referendo na AIJE 0603123-40: decisões liminares confirmadas",
+        "url": "https://www.vademecumprevidenciario.com.br/jurisprudencia/eme/876.3688.6297.2095",
+        "type": "press",
+        "note": "Reprodução da ementa do acórdão do TSE, julgado em 12/11 e publicado no Diário da Justiça em 10/12."
       }
     ]
   },

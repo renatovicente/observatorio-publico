@@ -170,12 +170,12 @@
     "state": "investigacao",
     "status": "Restrictions unanimously upheld; inquiry continues",
     "role": "Under investigation",
-    "updated": "2026-11-30",
+    "updated": "2026-12-10",
     "identifier": "STF Petition 16,877/DF",
     "summary": "An inquiry separate from Dark Horse is examining suspected money laundering and unlawful transfers abroad. The STF First Panel unanimously dismissed the defense appeal and maintained the cancellation of the passports, the ban on leaving Brazil and the restriction on contact with Willer Tomaz; the inquiry continues.",
-    "details": "The inquiry arose from an investigation into payments and betting in Rio Grande do Sul. According to news reports, the Federal Police are examining whether Flávio held an economic interest in companies linked to Willer Tomaz. On 28 October, the Federal Police said his Brazilian passports had been cancelled and that it was investigating the alleged breach of the restrictions. In the virtual hearing that ended on 30 November, all four members of the First Panel joined Alexandre de Moraes in dismissing the appeal and maintaining the restrictions on the ground of risk to the inquiry.",
-    "defense": "Flávio denies holding a joint account, having an ownership stake or committing wrongdoing. His defense sought Alexandre de Moraes’s removal as rapporteur, reassignment to André Mendonça and revocation of the restrictions; it argued that friendship explained travel and contacts, that Santander had not confirmed Flávio’s participation in the account mentioned and that the restrictions lacked justification. Willer Tomaz also denies wrongdoing.",
-    "limit": "The ruling maintained interim restrictions and did not close the inquiry or constitute a conviction. The Federal Police clarified that restrictions on travel documents alone do not make a person a fugitive or authorize arrest. The case is sealed. Tomaz’s involvement in the INSS case does not automatically make Flávio a subject of that investigation.",
+    "details": "The inquiry arose from an investigation into payments and betting in Rio Grande do Sul. According to news reports, the Federal Police are examining whether Flávio held an economic interest in companies linked to Willer Tomaz. On 28 October, the Federal Police said his Brazilian passports had been cancelled and that it was investigating the alleged breach of the restrictions. In the virtual hearing that ended on 30 November, all four members of the First Panel joined Alexandre de Moraes in dismissing the appeal and maintaining the restrictions on the ground of risk to the inquiry. On 10 December, Flávio and his defense again challenged the inquiry’s origin, its rapporteur and access to the sealed records.",
+    "defense": "Flávio denies holding a joint account, having an ownership stake or committing wrongdoing. His defense sought Alexandre de Moraes’s removal as rapporteur, reassignment to André Mendonça and revocation of the restrictions. On 10 December, it said the original inquiry had no connection with the senator, described the investigation as a fishing expedition and said it still lacked access to the document that, according to the defense, authorized the collection of cloud data. Willer Tomaz also denies wrongdoing.",
+    "limit": "The ruling maintained interim restrictions and did not close the inquiry or constitute a conviction. The Federal Police clarified that restrictions on travel documents alone do not make a person a fugitive or authorize arrest. The case is sealed. The claim that data belonging to Flávio’s daughters were collected comes from the defense and was not confirmed by the STF; the Federal Police did not comment on the merits. Tomaz’s involvement in the INSS case does not automatically make Flávio a subject of that investigation.",
     "events": [
       {
         "date": "2026-10-16",
@@ -211,6 +211,11 @@
         "date": "2026-11-30",
         "title": "Panel unanimously maintains restrictions",
         "text": "All four First Panel justices joined the rapporteur and dismissed the defense appeal."
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Defense again challenges the inquiry",
+        "text": "Flávio and his lawyers challenged the origin and rapporteur of the inquiry and said they lacked full access to the sealed records."
       }
     ],
     "sources": [
@@ -285,6 +290,14 @@
         "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados",
         "type": "press",
         "note": "Records the panel outcome concluded on 30 November and notes that the measures are interim."
+      },
+      {
+        "publisher": "UOL",
+        "date": "2026-12-11",
+        "title": "Flávio and defense challenge the inquiry and access to the records",
+        "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/flavio-bolsonaro-diz-que-pf-pediu-quebra-de-sigilo-de-filhas-e-cita-moraes.ghtm",
+        "type": "press",
+        "note": "Report by Nino Guimarães and Carlos Catelan; records the defense’s account and notes that the alleged collection of the daughters’ data was not confirmed."
       }
     ]
   },
@@ -439,14 +452,14 @@
     "category": "Criminal",
     "court": "STF · Federal Police · PGR",
     "state": "investigacao",
-    "status": "Criminal complaint filed; preliminary response pending",
+    "status": "Criminal complaint filed; defense seeks agreement and challenges service",
     "role": "Subject of a criminal complaint; complaint not yet accepted by the Court",
-    "updated": "2026-11-20",
+    "updated": "2026-12-09",
     "identifier": "STF Inquiry 5,045",
-    "summary": "The Prosecutor General’s Office filed a criminal complaint alleging that Flávio committed calúnia, the offense of falsely accusing someone of a crime, against Lula in a January 2026 post. Alexandre de Moraes ordered service by public notice for a preliminary response; the STF First Panel must still decide whether to accept the complaint.",
-    "details": "The Federal Police completed the investigation in June. On 18 November, the PGR filed the complaint, alleging that the post attributed to Lula crimes connected with the United States’ accusations against Nicolás Maduro. In a ruling dated 20 November, Moraes allowed 15 days for a response and ordered service by public notice, which was published on 23 November.",
-    "defense": "Before the complaint was filed, the defense argued that the post contained political commentary and a prediction about the future, and that the references to crimes concerned Nicolás Maduro without a specific false accusation against Lula. No preliminary response to the complaint was located.",
-    "limit": "Filing the criminal complaint does not make Flávio a defendant and is not a conviction. The First Panel will decide whether to accept or reject it after the response. The service ruling did not decide the merits of the allegation.",
+    "summary": "The Prosecutor General’s Office filed a criminal complaint alleging that Flávio committed calúnia, the offense of falsely accusing someone of a crime, against Lula in a January 2026 post. The defense expressed interest in learning the terms of a possible non-prosecution agreement and challenged service by public notice; the STF First Panel must still decide whether to accept the complaint.",
+    "details": "The Federal Police completed the investigation in June. On 18 November, the PGR filed the complaint, alleging that the post attributed to Lula crimes connected with the United States’ accusations against Nicolás Maduro. Moraes ordered service by public notice and a period for a preliminary response. On 9 December, the defense asked for the proceedings to be stayed while it discussed a possible agreement with the PGR and requested service by letter rogatory at an address in Miami.",
+    "defense": "The defense argues that the post contained political commentary and a prediction about the future and that the references to crimes concerned Nicolás Maduro without a specific false accusation against Lula. On 9 December, it said Flávio was not at an unknown address, challenged service by public notice and expressed interest in learning the conditions of a possible non-prosecution agreement.",
+    "limit": "Filing the criminal complaint does not make Flávio a defendant and is not a conviction. Expressing interest in a possible agreement does not mean that the PGR offered one or that an agreement was concluded. The First Panel must still decide whether to accept or reject the complaint.",
     "events": [
       {
         "date": "2026-06-26",
@@ -467,6 +480,11 @@
         "date": "2026-11-20",
         "title": "Preliminary response ordered",
         "text": "Moraes ordered service by public notice and allowed 15 days for the defense to respond before the Court considers accepting the complaint."
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Defense requests negotiations and challenges service",
+        "text": "The lawyers expressed interest in a possible agreement, asked for the case to be stayed and requested service at an address in the United States."
       }
     ],
     "sources": [
@@ -501,6 +519,14 @@
         "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-determina-citacao-de-flavio-sobre-calunia-contra-lula",
         "type": "press",
         "note": "Report by André Richter; it explains that the Panel must still decide whether to accept the complaint."
+      },
+      {
+        "publisher": "UOL",
+        "date": "2026-12-09",
+        "title": "Defense seeks an agreement with the PGR and requests service in Miami",
+        "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/defesa-de-flavio-busca-acordo-com-pgr-e-pede-notificacao-em-miami.ghtm",
+        "type": "press",
+        "note": "Report by Nino Guimarães; records the defense requests, not acceptance of an agreement by the PGR or STF."
       }
     ]
   },
@@ -1571,6 +1597,64 @@
         "url": "https://www.congressoemfoco.com.br/noticia/123549/cueva-cobra-esclarecimentos-da-meta-sobre-favorecimento-a-flavio",
         "type": "press",
         "note": "Identified journalism supplements the scope of the ruling and notes that opening the action does not establish the allegations."
+      }
+    ]
+  },
+  {
+    "id": "aije-nikolas-marcal-2026",
+    "title": "AIJE on the digital activity of Nikolas Ferreira and Pablo Marçal",
+    "category": "Electoral",
+    "court": "Superior Electoral Court (TSE)",
+    "state": "investigacao",
+    "status": "AIJE admitted; interim measures affirmed; merits pending",
+    "role": "Under investigation with his running mate and supporters",
+    "updated": "2026-11-12",
+    "identifier": "TSE AIJE 0603123-40.2026.6.00.0000",
+    "summary": "The TSE is processing an action alleging that Flávio’s campaign may have benefited from coordinated digital activity by Nikolas Ferreira and Pablo Marçal. The full Court unanimously affirmed the interim measures previously imposed; the merits remain pending.",
+    "details": "The Brasil Pronto pra Mais coalition alleged abuse of political and economic power and misuse of the media. On 19 and 23 October, the Electoral Inspector General restricted republication of content already removed, paid boosting and possible preferential treatment, and required data preservation and platform reports. In a judgment concluded on 12 November, the full Court affirmed the two interim rulings; the judgment was published on 10 December.",
+    "defense": "The open sources consulted record that Flávio and the other subjects were given five days to present a defense. No statement by Flávio specifically addressing this AIJE was located.",
+    "limit": "The affirmance maintained interim measures directed mainly at the accounts of Nikolas and Marçal and at the platforms. It did not decide the merits, establish coordinated activity or make Flávio responsible for third-party posts. The judgment published in December records a decision taken on 12 November; that is therefore the record’s factual update date.",
+    "events": [
+      {
+        "date": "2026-10-19",
+        "title": "AIJE admitted and first interim measures imposed",
+        "text": "The Electoral Inspector General admitted the action, opened a defense period and restricted republication and paid boosting connected with the accounts of Nikolas and Marçal."
+      },
+      {
+        "date": "2026-10-23",
+        "title": "Digital monitoring expanded",
+        "text": "Meta and X received additional orders concerning preservation, reports and prevention of preferential treatment until the second round."
+      },
+      {
+        "date": "2026-11-12",
+        "title": "Full Court affirms interim measures",
+        "text": "The TSE unanimously affirmed the interim rulings without deciding the investigated parties’ responsibility on the merits."
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "TSE",
+        "date": "2026-10-19",
+        "title": "Electoral Inspector General bars Nikolas and Marçal from reposting removed content",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/corregedor-eleitoral-proibe-nikolas-e-marcal-de-voltar-a-divulgar-conteudos-proibidos-pelo-tse",
+        "type": "official",
+        "note": "The institutional report identifies the investigated parties, admission of the AIJE, the interim measures and the limits of the ruling."
+      },
+      {
+        "publisher": "TSE",
+        "date": "2026-10-24",
+        "title": "Electoral Inspector General orders six-hourly reports on posts",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/corregedor-do-tse-determina-que-meta-e-x-apresentem-relatorios-a-cada-seis-horas-sobre-publicacoes-de-nikolas-e-marcal",
+        "type": "official",
+        "note": "Records the additional orders to the platforms and notes the absence of proof of algorithmic preferential treatment."
+      },
+      {
+        "publisher": "Vade Mecum Previdenciário",
+        "date": "2026-12-10",
+        "title": "Affirmance in AIJE 0603123-40: interim rulings confirmed",
+        "url": "https://www.vademecumprevidenciario.com.br/jurisprudencia/eme/876.3688.6297.2095",
+        "type": "press",
+        "note": "Reproduction of the TSE judgment summary, decided on 12 November and published in the court gazette on 10 December."
       }
     ]
   },
